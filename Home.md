@@ -10,7 +10,7 @@ for rv32:
 ./configure --prefix=/opt/rv32zfinx/ --with-arch=rv32gczfinx --with-abi=ilp32 --with-multilib-generator="rv32gczfinx-ilp32--"
 
 for rv32e:
-./configure --prefix=/opt/rv32emafdczfinx/ --with-arch=rv32eczfinx --with-abi=ilp32e --with-multilib-generator="rv32emafdczfinx-ilp32e--"
+./configure --prefix=/opt/rv32eczfinx/ --with-arch=rv32eczfinx --with-abi=ilp32e --with-multilib-generator="rv32eczfinx-ilp32e--"
 ```
 
 notice that zfinx only support with abi—— ilp32、ilp32e、lp64
