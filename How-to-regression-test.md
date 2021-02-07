@@ -49,8 +49,6 @@ $ ./configure --prefix=/opt/rv32e/ --with-arch=rv32ec --with-abi=ilp32e --with-m
 
 ```
 # you can use make -j* to make speed up
-$ make check-gcc-newlib 
-$ make check-binutils-newlib
 # see the report
 $ make report-gcc-newlib 2>&1|tee gcclog.md
 $ make report-binutils-newlib 2>&1|tee binutilslog.md
